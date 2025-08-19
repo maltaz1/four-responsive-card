@@ -1,0 +1,111 @@
+main {
+  font-family: Poppins;
+}
+
+.title {
+  text-align: center;
+  width: 600px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  padding: 30px;
+}
+
+.title h1 {
+  font-size: 2.5rem;
+  color: hsl(234, 12%, 34%);
+  font-weight: 200;
+  margin-bottom: 1rem;
+}
+
+.title h1 span {
+  color: #000;
+  font-weight: 600;
+}
+
+.title p {
+  color: hsl(234, 12%, 34%);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "supervisor team-builder calculator"
+    "supervisor karma calculator";
+  gap: 2rem;
+  max-width: 1600px;
+  height: 40rem;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: left;
+}
+
+.supervisor {
+  border-top: 6px solid hsl(180, 62%, 55%);
+  border-radius: 10px;
+  border-radius: 10px;
+  grid-area: supervisor;
+  margin: 9rem 0 9rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-builder {
+  border-top: 6px solid hsl(0, 78%, 62%);
+  border-radius: 10px;
+  border-radius: 10px;
+  grid-area: team-builder;
+  display: flex;
+  flex-direction: column;
+}
+
+.karma {
+  border-top: 6px solid hsl(34, 97%, 64%);
+  border-radius: 10px;
+  border-radius: 10px;
+  grid-area: karma;
+  display: flex;
+  flex-direction: column;
+}
+
+.calculator {
+  border-top: 6px solid hsl(212, 86%, 64%);
+  border-radius: 10px;
+  border-radius: 10px;
+  grid-area: calculator;
+  margin: 9rem 0 9rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.supervisor,
+.team-builder,
+.karma,
+.calculator {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+  padding: 2rem;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.cards img {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  width: 90px;
+  height: 90px;
+  margin: 1rem;
+}
+
+.cards h2 {
+  margin: 0rem 2rem 1rem 1rem;
+  font-size: 1.5rem;
+}
+
+.cards p {
+  margin: 0 0 0 1rem;
+  color: hsl(212, 6%, 44%);
+  font-size: 1rem;
+}
